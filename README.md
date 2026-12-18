@@ -1,4 +1,8 @@
-    ref:   https://github.com/diyism/magnus_for_bt300/blob/master/kasm.sh
+    创建新桌面及从眼镜访问参考:   https://github.com/diyism/magnus_for_bt300/blob/master/kasm.sh
+
+    如果只是像sunshine之类一样附着在已有桌面:
+    $ vncserver :1 -noxstartup -publicIP 192.168.0.3
+    
 
 =================================================
 
