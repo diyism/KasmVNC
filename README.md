@@ -2,6 +2,8 @@
 
     如果只是像sunshine之类一样附着在已有桌面:
     $ vncserver :1 -noxstartup -publicIP 192.168.0.3
+    $ nohup kasmxproxy -a :0 -v :1 >/dev/null 2>&1 &
+    然后从手机/平板访问 http://192.168.0.3:8444 即可
     
 
 =================================================
