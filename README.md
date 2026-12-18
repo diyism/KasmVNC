@@ -2,7 +2,15 @@
 
     如果只是像sunshine之类一样附着在已有桌面:
     $ vncserver -kill :1
-    $ rm ~/.vnc/kasmvnc.yaml
+    $ cat ~/.vnc/kasmvnc.yaml
+    network:
+      ssl:
+        require_ssl: false
+    desktop:
+      resolution:
+        width: 1920
+        height: 1080
+      allow_resize: false     # 关键：禁止客户端改变分辨率
     $ vncserver :1 -noxstartup -publicIP 192.168.0.3
     $ nohup kasmxproxy -a :0 -v :1 >/dev/null 2>&1 &
     然后从手机/平板访问 http://192.168.0.3:8444 即可
