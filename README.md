@@ -16,7 +16,7 @@
     然后从手机/平板访问 http://192.168.0.3:8444
     网页里侧栏拉出, Settings里 Scaling Mode选Local Scaling
     
-    但是KasmVNC相较于moonlight, 有页面滚动重影问题, 且不支持touchpad模式, 更好用的仍然是sunshine/moonlight
+    但是KasmVNC相较于moonlight, 有页面滚动重影问题, 延迟极大(用拖选文字法看到延迟3秒以上), 且不支持touchpad模式, 更好用的仍然是sunshine/moonlight
 =================================================
 
 # KasmVNC - Linux Web Remote Desktop
