@@ -13,7 +13,8 @@
       allow_resize: false     # 关键：禁止客户端改变分辨率
     $ vncserver :1 -noxstartup
     $ nohup kasmxproxy -a :0 -v :1 >/dev/null 2>&1 &
-    然后从手机/平板访问 http://192.168.0.3:8444 即可
+    然后从手机/平板访问 http://192.168.0.3:8444
+    网页里侧栏拉出, Settings里 Scaling Mode选Local Scaling
     
 
 =================================================
